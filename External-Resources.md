@@ -1,0 +1,6 @@
+- [Transverse wave using slinky](https://www.youtube.com/watch?v=g8GcMn7K0u4)
+- [Longitudinal wave using slinky](https://www.youtube.com/watch?v=fMJrtheQfZw)
+- [Close-up photo of a vinyl record](https://www.pinterest.com/pin/295408056785985095/)
+- [Wikipedia Radio Jamming article](https://en.wikipedia.org/wiki/Radio_jamming#Method) regarding Subtle Jamming: "Thanks to the FM capture effect, frequency modulated broadcasts may be jammed, unnoticed, by a simple unmodulated carrier."
+- [How to use multiple devices](https://lists.gnu.org/archive/html/discuss-gnuradio/2015-02/msg00033.html) in a single GNU Radio Flowgraph. **Summary**: in Device Arguments, put `hackrf=0` for one of the blocks, and `hackrf=1` for the other block.
+- Deep-dive into [what an IQ signal is](https://www.ieee.li/pdf/essay/quadrature_signals.pdf) (very mathy)
