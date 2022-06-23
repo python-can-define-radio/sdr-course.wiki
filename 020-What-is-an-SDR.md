@@ -19,9 +19,9 @@ But what if you wanted to convey audio?
 Let's talk about the classic [string-between-two-cans](https://duckduckgo.com/?q=string+between+two+cans&t=h_&iar=images&iax=images&ia=images).
 
 ```
--------                    -------
-  Can -------- String ------ Can  
--------                    -------
+-------                     -------
+  Can  ------- String ------  Can  
+-------                     -------
 ```
 
 1. What's happening?
@@ -30,5 +30,19 @@ Let's talk about the classic [string-between-two-cans](https://duckduckgo.com/?q
 
 (_discuss in small groups._)
 
-## 
+### Microphones
+
+Let's imagine a new, similar setup:
+
+```
+--------------                   ----------
+  Microphone -------- Wire ------  Speaker
+--------------                   ----------
+```
+
+What's the difference between this and the string+cans setup?
+
+What kind of signal is carried on the string? On the wire?
+
+(_discuss in small groups._)
 
