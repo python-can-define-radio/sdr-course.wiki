@@ -46,6 +46,6 @@ What kind of signal is carried on the string? On the wire?
 
 (_discuss in small groups._)
 
-### For more info...
+## For more info...
 
 See https://wiki.gnuradio.org/index.php?title=What_Is_GNU_Radio
