@@ -37,7 +37,7 @@ time.sleep(1)
 s.close()
 ```
 
-We're going to use these to simulate aspects of how SDRs handle data.
+We're going to use these to simulate how SDRs handle data.
 
 The plan:
 
