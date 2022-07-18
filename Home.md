@@ -1,1 +1,3 @@
-Welcome to the sdr-course wiki!
+## Welcome to the SDR Course!
+
+Navigate using the "Pages" on the right.
