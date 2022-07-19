@@ -16,6 +16,10 @@ Noise Source  ⟶  Low Pass Filter  ⟶  Osmocom sink
 
 ## How to set the Parameters
 
+### For the `samp_rate` variable:
+
+- Value: `2e6`
+
 ### For the Low Pass Filter:
 
 - Cutoff Freq: `cut_freq_slider`
