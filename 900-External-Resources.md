@@ -1,5 +1,3 @@
-- [Transverse wave using slinky](https://www.youtube.com/watch?v=g8GcMn7K0u4)
-- [Longitudinal wave using slinky](https://www.youtube.com/watch?v=fMJrtheQfZw)
 - [Close-up photo of a vinyl record](https://www.pinterest.com/pin/295408056785985095/)
 - [How Computers Work: Binary & Data (Useful for showing samples)](https://www.youtube.com/watch?v=USCBCmwMCDA)
 - [Wikipedia Radio Jamming article](https://en.wikipedia.org/wiki/Radio_jamming#Method) regarding Subtle Jamming: "Thanks to the FM capture effect, frequency modulated broadcasts may be jammed, unnoticed, by a simple unmodulated carrier."
