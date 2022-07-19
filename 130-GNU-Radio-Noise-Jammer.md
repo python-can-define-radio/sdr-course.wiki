@@ -73,6 +73,12 @@ Noise Source  ⟶  Low Pass Filter  ⟶  Osmocom sink
 
 ## Discussion
 
+### How do I know if it's working?
+
+You'll need to have a receiving device to verify that the transmission is working. In class, the easiest approach is to ask another student to open GQRX.
+
+You can increase the power by setting the IF Gain higher. The highest IF Gain for a Hack RF is documented [here](https://hackrf.readthedocs.io/en/latest/faq.html#what-gain-controls-are-provided-by-hackrf).
+
 ### Noise Types
 
 - Notice that the Noise Source has multiple Noise Types. As per the [documentation](https://wiki.gnuradio.org/index.php/Noise_Source), only Uniform and Gaussian are supported. As a result, the other two Noise Types will produce nothing, and the Waterfall will, as a result, be empty.
