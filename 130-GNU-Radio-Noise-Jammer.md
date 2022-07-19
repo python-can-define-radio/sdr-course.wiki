@@ -1,6 +1,9 @@
+## Disclaimer
+
+Intentionally disrupting someone's wireless connection (i.e., using a jammer) is illegal in most countries. This should only be used for research purposes in an environment that is sufficiently radio-shielded from other electronics.
+
 ## Summary
 
-**Note:** Intentionally disrupting someone's wireless connection (i.e., using a jammer) is illegal in most countries. This should only be used for research purposes in an environment that is sufficiently radio-shielded from other electronics.
 
 ```
 Noise Source  ⟶  Low Pass Filter  ⟶  Osmocom sink
