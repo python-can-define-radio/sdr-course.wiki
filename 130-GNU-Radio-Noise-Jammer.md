@@ -5,6 +5,8 @@ Intentionally disrupting someone's wireless connection (i.e., using a jammer) is
 ## Summary
 
 ```
+GUI Range        GUI Range        GUI Range
+
 Noise Source  ⟶  Low Pass Filter  ⟶  Osmocom sink
                                   ⟶  Waterfall sink
 ```
