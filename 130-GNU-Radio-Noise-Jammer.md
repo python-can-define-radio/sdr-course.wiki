@@ -22,16 +22,7 @@ Noise Source  ⟶  Low Pass Filter  ⟶  Osmocom sink
 
 ## How to set the Parameters
 
-### For the `samp_rate` variable:
-
-- Value: `2e6`
-
-### For the Low Pass Filter:
-
-- Cutoff Freq: `cut_freq_slider`
-- Transition Width: `tr_width_slider`
-
-### For the First GUI Range (Not pictured above)
+### For the First GUI Range:
 
 - Id: `cut_freq_slider`
 - Default Value: `200e3`
@@ -39,7 +30,7 @@ Noise Source  ⟶  Low Pass Filter  ⟶  Osmocom sink
 - Stop: `1e6`
 - Step: `50e3`
 
-### For the Second GUI Range (Not pictured above)
+### For the Second GUI Range:
 
 - Id: `tr_width_slider`
 - Default Value: `200e3`
@@ -47,25 +38,34 @@ Noise Source  ⟶  Low Pass Filter  ⟶  Osmocom sink
 - Stop: `1e6`
 - Step: `50e3`
 
-### For the Noise Source:
+### For the Third GUI Range:
 
-- Leave all as defaults.
-
-### For the Osmocom Sink
-
-- Ch0: Frequency (Hz): `freq_slider`
-- Ch0: Frequency Correction (ppm): `0`
-- Ch0: RF Gain (dB): 0
-- Ch0: IF Gain (dB): 32
-- Ch0: BF Gain (dB): 32
-
-### For the Third GUI Range (Not pictured above)
-
-- Id: `freq_slider`
+- Id: `center_freq_slider`
 - Default Value: `98.5e6`
 - Start: `89e6`
 - Stop: `108e6`
 - Step: `1e3`
+
+### For the Low Pass Filter:
+
+- Cutoff Freq: `cut_freq_slider`
+- Transition Width: `tr_width_slider`
+
+### For the Noise Source:
+
+- Leave all as defaults.
+
+### For the `samp_rate` variable (Not pictured above):
+
+- Value: `2e6`
+
+### For the Osmocom Sink:
+
+- Ch0: Frequency (Hz): `center_freq_slider`
+- Ch0: Frequency Correction (ppm): `0`
+- Ch0: RF Gain (dB): 0
+- Ch0: IF Gain (dB): 32
+- Ch0: BF Gain (dB): 0
 
 ### For the Waterfall Sink:
 
