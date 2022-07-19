@@ -58,9 +58,9 @@ Noise Source  ⟶  Low Pass Filter  ⟶  Osmocom sink
 ### For the Third GUI Range (Not pictured above)
 
 - Id: `freq_slider`
-- Default Value: `98.5e3`
-- Start: `89e3`
-- Stop: `108e3`
+- Default Value: `98.5e6`
+- Start: `89e6`
+- Stop: `108e6`
 - Step: `1e3`
 
 ### For the Waterfall Sink:
