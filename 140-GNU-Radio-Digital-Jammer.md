@@ -19,6 +19,10 @@ Random source  ⟶  Constellation modulator  ⟶  Osmocom sink
 
 ## How to set the Parameters
 
+### For the `samp_rate` variable (Not pictured above):
+
+- Value: `2e6`
+
 ### For the GUI Range:
 
 - Id: `center_freq_slider`
