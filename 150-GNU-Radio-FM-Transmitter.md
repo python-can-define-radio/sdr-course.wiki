@@ -39,6 +39,8 @@ Wav File Source  ⟶  Rational Resampler  ⟶  WBFM Transmit  ⟶  Osmocom sink
 - Type: `Float -> Float (Real Taps)`
 - Interpolation: `int(samp_rate)`
 - Decimation: Check the sample rate in the properties of the file. If you can't find the sample rate, put `int(20e3)`. The song will play either too fast or too slowly; adjust up or down to make the song sound normal.
+  Good Example: `21000`
+  Bad Example: `21000 Hz`  (don't put the "Hz" part)
 
 ### For the WBFM Transmit:
 
