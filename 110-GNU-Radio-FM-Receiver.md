@@ -13,7 +13,7 @@ Osmocom Source  ⟶  Band Pass Filter  ⟶  WBFM Receive  ⟶  Rational Resample
 
 ```
 
-- Have a (working) slider to pick the frequency that you're tuning in to. Working means the HackRF changes frequency when the slider changes
+- Have a (working) slider to pick the frequency that you're tuning in to. Working means your physical SDR changes frequency when the slider changes
 - Demodulate the sound and play it
 - Have two (2) waterfall sinks: one before the Band Pass Filter, and one after
 - Have the centers of the waterfall sinks set correctly (OR SET TO ZERO)
