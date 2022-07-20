@@ -7,7 +7,7 @@ GUI Range
 
 GUI Range
 
-
+                ⟶  Time sink
                 ⟶  Waterfall sink    ⟶  Waterfall sink                                            
 Osmocom Source  ⟶  Band Pass Filter  ⟶  WBFM Receive  ⟶  Rational Resampler  ⟶  Audio Sink                          
 
@@ -91,6 +91,11 @@ Osmocom Source  ⟶  Band Pass Filter  ⟶  WBFM Receive  ⟶  Rational Resample
 ### For BOTH Waterfall Sinks:
 
 - Leave all as defaults.
+
+### For the Time Sink:
+
+- Leave all as defaults.
+
 
 ## Discussion
 
