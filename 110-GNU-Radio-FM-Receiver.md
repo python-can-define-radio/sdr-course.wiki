@@ -52,7 +52,7 @@ Osmocom Source  ⟶  Band Pass Filter  ⟶  WBFM Receive  ⟶  Rational Resample
 - Default Value: `favorite_stations`
 - Start: `89e6`
 - Stop: `108e6`
-- Step: `1e3`
+- Step: `20e3`
 
 ### For the `samp_rate` variable (Not pictured above):
 
