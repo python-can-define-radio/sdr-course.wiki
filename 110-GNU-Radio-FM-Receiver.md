@@ -54,13 +54,6 @@ Osmocom Source  ⟶  Band Pass Filter  ⟶  WBFM Receive  ⟶  Rational Resample
 - Stop: `108e6`
 - Step: `1e3`
 
-### For the Band Pass Filter:
-
-- FIR Type: `Complex -> Complex (Complex Taps) (Decim)`
-- Low Cutoff Freq: `-100e3` (notice the negative)
-- High Cutoff Freq: `100e3`
-- Transition Width: `100e3`
-
 ### For the `samp_rate` variable (Not pictured above):
 
 - Value: `8e6`
@@ -72,6 +65,13 @@ Osmocom Source  ⟶  Band Pass Filter  ⟶  WBFM Receive  ⟶  Rational Resample
 - Ch0: RF Gain (dB): `0`
 - Ch0: IF Gain (dB): `if_gain_slider`
 - Ch0: BF Gain (dB): `32`
+
+### For the Band Pass Filter:
+
+- FIR Type: `Complex -> Complex (Complex Taps) (Decim)`
+- Low Cutoff Freq: `-100e3` (notice the negative)
+- High Cutoff Freq: `100e3`
+- Transition Width: `100e3`
 
 ### For the WBFM Receive:
 
