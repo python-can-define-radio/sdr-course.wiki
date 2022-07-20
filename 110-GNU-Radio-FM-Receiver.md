@@ -57,6 +57,11 @@ Osmocom Source  ⟶  Band Pass Filter  ⟶  WBFM Receive  ⟶  Rational Resample
 - Ch0: IF Gain (dB): `if_gain_slider`
 - Ch0: BF Gain (dB): `32`
 
+### For the WBFM Receive:
+
+- Quadrature Rate: `samp_rate`
+- Audio Decimation: `1`
+
 ### For the Rational Resampler:
 
 - Type: `Float -> Float (Real Taps)`
@@ -67,9 +72,13 @@ Osmocom Source  ⟶  Band Pass Filter  ⟶  WBFM Receive  ⟶  Rational Resample
 
 - Sample Rate: `48 kHz` (Pick from drop-down menu)
 
-### For the Waterfall Sink:
+### For the LEFTMOST Waterfall Sink (connected from the Osmocom Source):
 
 - Leave all as defaults.
+
+### For the RIGHTMOST Waterfall Sink (connected from the Rational Resampler):
+
+- Bandwidth (Hz): `48e3`
 
 ## Discussion
 
