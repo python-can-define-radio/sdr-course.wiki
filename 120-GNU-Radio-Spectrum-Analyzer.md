@@ -11,9 +11,8 @@ Osmocom Source  ⟶  Band Pass Filter  ⟶  WBFM Receive  ⟶  Rational Resample
 
 ```
 
-- _(Note: the ~~ means it's the same as FM Radio.)_
-- ~~ Have a (working) slider to pick the frequency that you're tuning in to. Working means your physical SDR changes frequency when the slider changes
-- ~~ Demodulate the sound and play it (i.e., demodulate the center of the spectrum that you're viewing, just like in the FM Radio)
+- Have a (working) slider to pick the frequency that you're tuning in to. Working means your physical SDR changes frequency when the slider changes
+- Demodulate the sound and play it (i.e., demodulate the center of the spectrum that you're viewing, just like in the FM Radio)
 - Set `samp_rate` to 10000000 (10 Million)
 - Have the following sinks connected from the osmocom source:
   - Frequency
@@ -43,8 +42,12 @@ All parameters are the same as the [FM Receiver](https://github.com/python-can-d
 - Id: `center_freq_slider`
 - Default Value: `107.9e6`
 - Start: `89e6`
-- Stop: `108e6`
-- Step: `1e3`
+- Stop: `500e6`
+- Step: `10e3`
+
+### For the `samp_rate` variable (Not pictured above):
+
+- Value: `10e6`
 
 ### For the GUI sink:
 
