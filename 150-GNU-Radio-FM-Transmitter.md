@@ -59,4 +59,4 @@ Wav File Source  ⟶  Rational Resampler  ⟶  WBFM Transmit  ⟶  Osmocom sink
 
 ## Discussion
 
-- Try different audio files.
+- Try different audio files, different IF Gains, and different broadcast frequencies.
