@@ -7,7 +7,7 @@ Convert wiki to html:
 from pathlib import Path
 import subprocess
 
-
+print("NOT DONE YET!")
 pandoc_path = Path("whatever")
 
 p = Path(".")
@@ -19,7 +19,7 @@ def runPandoc(filen):
     subprocess.run([pandoc_path, "-s", filen, "-o", newFn])
 
 for fn in fns:
-    runPandoc(fn)
+    print("This is where you would do runPandoc(fn).")
 ```
 
 
