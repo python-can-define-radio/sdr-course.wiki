@@ -22,8 +22,6 @@ Osmocom Source  ⟶  Band Pass Filter  ⟶  WBFM Receive  ⟶  Rational Resample
 
 ## How to set the Parameters
 
-_Note: Many of these are quite similar to the [FM Receiver](https://github.com/python-can-define-radio/sdr-course/wiki/110-GNU-Radio-FM-Receiver). Feel free to copy/paste (as long as you don't break the rules of the test)._
-
 ### For the First GUI Range:
 
 - Id: `if_gain_slider`
