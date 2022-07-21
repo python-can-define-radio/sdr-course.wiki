@@ -14,30 +14,25 @@ Osmocom Source  ⟶  Band Pass Filter  ⟶  WBFM Receive  ⟶  Rational Resample
 - Have a (working) slider to pick the frequency that you're tuning in to. Working means your physical SDR changes frequency when the slider changes
 - Demodulate the sound and play it (i.e., demodulate the center of the spectrum that you're viewing, just like in the FM Radio)
 - Set `samp_rate` to 10000000 (10 Million)
-- Have the following sinks connected from the osmocom source:
-  - Frequency
-  - Waterfall
-  - Time
-  - Constellation
-- Have the centers of the Freq and Waterfall sinks set correctly (OR SET TO ZERO)
-- Have the bandwidths of the Freq and Waterfall sinks set correctly
+- Have a GUI sink connected directly from the osmocom source
+- Have the center of the GUI sink set correctly (OR SET TO ZERO)
+- Have the bandwidth of the GUI sink set correctly
 - For the center frequency slider, set the "Stop" to 500 Million, and "Step" to 10000 
 
 
 ## How to set the Parameters
 
-All parameters are the same as the [FM Receiver](https://github.com/python-can-define-radio/sdr-course/wiki/110-GNU-Radio-FM-Receiver), with the following modifications:
+_Note: Many of these are quite similar to the [FM Receiver](https://github.com/python-can-define-radio/sdr-course/wiki/110-GNU-Radio-FM-Receiver). Feel free to copy/paste (as long as you don't break the rules of the test)._
 
+### For the First GUI Range:
 
-### For the GUI Chooser:
+- Id: `if_gain_slider`
+- Default Value: `24`
+- Start: `0`
+- Stop: `40`
+- Step: `8`
 
-- This block exists in the FM Receiver, but not in the Spectrum Analyzer. So, delete it if you haven't already.
-
-### For BOTH Waterfall sinks:
-
-- Delete these too.
-
-### For the `center_freq_slider` GUI Range:
+### For the Second GUI Range:
 
 - Id: `center_freq_slider`
 - Default Value: `107.9e6`
@@ -50,6 +45,40 @@ All parameters are the same as the [FM Receiver](https://github.com/python-can-d
 - Value: `10e6`
 
 ### For the GUI sink:
+
+- Leave all as defaults.
+
+### For the Osmocom Source:
+
+- Ch0: Frequency (Hz): `center_freq_slider`
+- Ch0: Frequency Correction (ppm): `0`
+- Ch0: RF Gain (dB): `0`
+- Ch0: IF Gain (dB): `if_gain_slider`
+- Ch0: BB Gain (dB): `32`
+
+### For the Band Pass Filter:
+
+- FIR Type: `Complex -> Complex (Complex Taps) (Decim)`
+- Low Cutoff Freq: `-100e3` (notice the negative)
+- High Cutoff Freq: `100e3`
+- Transition Width: `100e3`
+
+### For the WBFM Receive:
+
+- Quadrature Rate: `samp_rate`
+- Audio Decimation: `1`
+
+### For the Rational Resampler:
+
+- Type: `Float -> Float (Real Taps)`
+- Interpolation: `int(48e3)`
+- Decimation: `int(samp_rate)`
+
+### For the Audio Sink:
+
+- Sample Rate: `48 kHz` (Pick from drop-down menu)
+
+### For the Time Sink:
 
 - Leave all as defaults.
 
