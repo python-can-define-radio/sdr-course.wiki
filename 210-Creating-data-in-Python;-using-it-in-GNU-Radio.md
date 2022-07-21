@@ -1,4 +1,4 @@
-Python:
+## The Python Part:
 
 ```python
 import numpy as np
@@ -29,7 +29,7 @@ f.close()
 ```
 
 
-GNU Radio Companion:
+## The GNU Radio Companion Part:
 
 ```
 File Source  ⟶  Unpack K Bits  ⟶  UChar to Float  ⟶  Time Sink
