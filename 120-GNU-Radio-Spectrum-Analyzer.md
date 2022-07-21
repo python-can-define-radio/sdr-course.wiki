@@ -76,10 +76,6 @@ Osmocom Source  ⟶  Band Pass Filter  ⟶  WBFM Receive  ⟶  Rational Resample
 
 - Sample Rate: `48 kHz` (Pick from drop-down menu)
 
-### For the Time Sink:
-
-- Leave all as defaults.
-
 
 ## Discussion
 
