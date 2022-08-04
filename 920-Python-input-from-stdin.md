@@ -12,3 +12,10 @@ Then run
 `cat fileWithTwoLines.txt > python3 dostuff.py`
 
 I haven't done binary reading from stdin yet.
+
+Here's how to create some binary data in python:
+```python
+with open("mystuff.bindata", "wb") as f:
+    f.write(bytes(range(65,150)))
+
+```
